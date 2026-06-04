@@ -11,6 +11,7 @@ public class DemoApplication {
 
 		ApplicationContext context = SpringApplication.run(DemoApplication.class, args);
 
+
 		Student s1 = new Student();
 		s1.age = 21;
 		s1.study();
